@@ -8,8 +8,9 @@ function getAutoSidebar() {
   const titles: Record<string, string> = {
     html: 'HTML 基础',
     css: 'CSS 与布局',
-    javascript: 'JavaScript 核心',
+    javascript: 'JS & TS',
     browser: '浏览器 & 网络',
+    backend: '后端',
     agent: 'Agent',
     framework: '前端框架',
     algorithm: '手撕&力扣算法题',
@@ -76,8 +77,9 @@ export default defineConfig({
     nav: [
       { text: 'HTML', link: '/html/' },
       { text: 'CSS', link: '/css/' },
-      { text: 'JavaScript', link: '/javascript/' },
+      { text: 'JS & TS', link: '/javascript/' },
       { text: '浏览器 & 网络', link: '/browser/' },
+      { text: '后端', link: '/backend/' },
       { text: 'Agent', link: '/agent/' },
       { text: '框架', link: '/framework/' },
       { text: '手撕&力扣', link: '/algorithm/' },
