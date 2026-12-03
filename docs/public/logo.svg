@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <title>FE Interview</title>
+  <title>Tech Interview</title>
   <desc>渐变对话气泡中包含代码括号</desc>
   <defs>
     <linearGradient id="g" x1="8" y1="14" x2="56" y2="58" gradientUnits="userSpaceOnUse">

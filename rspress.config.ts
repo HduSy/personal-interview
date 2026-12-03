@@ -68,12 +68,12 @@ export default defineConfig({
       path.join(__dirname, 'components/Excalidraw.tsx'),
     ],
   },
-  title: 'FE Interview',
-  description: '个人前端面试学习记录',
+  title: 'Tech Interview',
+  description: '个人技术面试学习记录',
   icon: '/favicon.svg',
   themeConfig: {
     logo: '/logo.svg',
-    logoText: 'FE Interview',
+    logoText: 'Tech Interview',
     nav: [
       { text: 'HTML', link: '/html/' },
       { text: 'CSS', link: '/css/' },
@@ -95,7 +95,7 @@ export default defineConfig({
       },
     ],
     footer: {
-      message: '© 2026 FE Interview · 种一棵树最好的时间是十年前，其次是现在。',
+      message: '© 2026 Tech Interview · 种一棵树最好的时间是十年前，其次是现在。',
     },
   },
 });
